@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_smile3"
+        android:icon="@drawable/outline_microbiology_24"
+        android:title="Bacterias" />
+    <item
+        android:id="@+id/navigation_info3"
+        android:icon="@drawable/outline_cardio_load_24"
+        android:title="Estructura" />
+    <item
+        android:id="@+id/navigation_video3"
+        android:icon="@drawable/outline_hangout_video_24"
+        android:title="Video informativo" />
+</menu>
