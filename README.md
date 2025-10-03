@@ -162,4 +162,3 @@ Fianlemte la pantalla de video.
 
 
 
-
